@@ -1,0 +1,165 @@
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f9fbf9;
+  color: #333;
+}
+
+/* Fixed Side Navigation */
+.sidenav {
+  height: 100%;
+  width: 180px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1b4332;
+  padding-top: 30px;
+  z-index: 1000;
+}
+
+.sidenav a {
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 16px;
+  color: #d8f3dc;
+  display: block;
+  transition: background-color 0.3s, padding-left 0.3s;
+}
+
+.sidenav a:hover {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  padding-left: 28px;
+}
+
+/* Push main content right so sidenav does not overlap */
+.main-content {
+  margin-left: 180px;
+}
+
+.section {
+  padding: 25px 30px;
+}
+
+/* Banner with Transparent Text Overlay */
+.banner {
+  position: relative;
+  width: 100%;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 15px 30px;
+  border-radius: 6px;
+  margin: 0;
+  text-align: center;
+}
+
+/* Slideshow Styling */
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Progress Bar Styling */
+.progress-container {
+  background: #e0e0e0;
+  height: 28px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  background: #4caf50;
+  height: 100%;
+  width: 0%;
+  color: white;
+  font-weight: bold;
+  line-height: 28px;
+  text-align: center;
+  transition: width 0.3s ease;
+}
+
+.status-message {
+  font-weight: bold;
+  color: #d90429;
+  min-height: 20px;
+}
+
+/* Action Buttons */
+button {
+  padding: 10px 18px;
+  font-size: 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+#join {
+  background-color: #2d6a4f;
+  color: white;
+}
+
+#join:disabled {
+  background-color: #9e9e9e;
+  cursor: not-allowed;
+}
+
+#reset {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* Collapsible FAQ Styling */
+.collapsible {
+  background-color: #d8f3dc;
+  color: #1b4332;
+  cursor: pointer;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 8px;
+  margin-right: 0;
+  display: block;
+}
+
+.collapsible:hover {
+  background-color: #b7e4c7;
+}
+
+.content {
+  display: none;
+  padding: 12px 16px;
+  background: #ffffff;
+  border: 1px solid #d8f3dc;
+  border-top: none;
+}

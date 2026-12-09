@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- Fixed Side Navigation -->
+  <nav class="sidenav">
+    <div class="nav-brand">KampusFit</div>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+
+    <!-- Full-Width Banner with Semi-Transparent Text Overlay -->
+    <header class="banner">
+      <img src="banner_fit.jpg" alt="Students exercising at KampusFit">
+      <div class="banner-overlay">
+        <h1>KampusFit Student Club</h1>
+        <p>Stronger Bodies, Sharper Minds — Train Together on Campus</p>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is UMT's official student fitness and wellness community. Whether you are a complete
+        beginner or an experienced athlete, we organize weekly strength sessions, outdoor cardio runs,
+        and flexibility workshops tailored to student schedules.
+      </p>
+    </section>
+
+    <!-- Coach Profile Card Section -->
+    <section id="coach" class="section bg-light">
+      <h2>Meet Your Head Coach</h2>
+      <div class="profile-card">
+        <img src="coach.jpg" alt="Coach Amirul Hakim" class="profile-img">
+        <h3>Amirul Hakim</h3>
+        <p class="profile-title">Certified Strength &amp; Conditioning Coach</p>
+        <p class="profile-desc">
+          Former varsity track athlete with 6 years of experience helping university students build
+          sustainable fitness habits and injury-free strength.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener">X / Twitter</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <a href="#join" class="contact-btn">Contact</a>
+      </div>
+    </section>
+
+    <!-- Join Section: Form Placed Over Background Image -->
+    <section id="join" class="join-section">
+      <div class="form-container">
+        <h2>Become a Member</h2>
+
+        <!-- Form Completion Progress Bar -->
+        <div class="progress-wrapper">
+          <div class="progress-track">
+            <div class="progress-fill" id="form-progress">0%</div>
+          </div>
+          <p id="progress-status" class="progress-status">Complete all 4 fields to submit</p>
+        </div>
+
+        <!-- Membership Sign-up Form -->
+        <form id="membership-form">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" class="tracked-field" placeholder="e.g. Nur Aina Binti Ali" required>
+
+          <label for="email">Student E-mail</label>
+          <input type="email" id="email" name="email" class="tracked-field" placeholder="e.g. s12345@ocean.umt.edu.my" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="tracked-field" placeholder="e.g. 012-3456789" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" name="activity" class="tracked-field" required>
+            <option value="">-- Select an activity --</option>
+            <option value="strength">Strength &amp; Conditioning</option>
+            <option value="cardio">Campus Running Club</option>
+            <option value="hiit">HIIT &amp; Circuit Training</option>
+            <option value="yoga">Mobility &amp; Yoga</option>
+          </select>
+
+          <button type="submit" class="submit-btn">Join KampusFit</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
