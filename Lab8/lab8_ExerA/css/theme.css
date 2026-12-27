@@ -1,0 +1,174 @@
+/* ==========================================================================
+   1. BRAND VARIABLES & BOOTSTRAP OVERRIDES
+   ========================================================================== */
+:root {
+  --brand: #0e7490;
+  --brand-dark: #0b3c49;
+  --brand-sand: #fdf6e7;
+  --brand-accent: #f2b544;
+  --brand-accent-hover: #e0a332;
+
+  --bs-primary: #0e7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+  --bs-body-color: #22333b;
+}
+
+/* ==========================================================================
+   2. TYPOGRAPHY & HEADINGS
+   ========================================================================== */
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+p {
+  line-height: 1.65;
+}
+
+.section-heading {
+  color: var(--brand-dark);
+}
+
+.heading-underline {
+  width: 64px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* ==========================================================================
+   3. NAVBAR & LOGO
+   ========================================================================== */
+.navbar {
+  background-color: var(--brand);
+}
+
+.navbar-brand {
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.brand-logo {
+  transition: transform 0.25s ease;
+}
+
+.navbar-brand:hover .brand-logo {
+  transform: rotate(-8deg) scale(1.05);
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* ==========================================================================
+   4. HERO CAROUSEL
+   ========================================================================== */
+.hero-slide {
+  height: 520px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, #0e7490 0%, #0b3c49 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, #0b3c49 0%, #155e75 60%, #0e7490 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, #115e59 0%, #0b3c49 100%);
+}
+
+.hero-title {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+/* ==========================================================================
+   5. BRANDED BUTTONS, BACKGROUNDS & ROOM CARDS
+   ========================================================================== */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #0b3c49;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: var(--brand-accent-hover);
+  border-color: var(--brand-accent-hover);
+  color: #0b3c49;
+}
+
+.bg-accent {
+  background-color: var(--brand-accent);
+}
+
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.bg-brand-dark {
+  background-color: var(--brand-dark);
+}
+
+.room-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(11, 60, 73, 0.14);
+}
+
+.featured-card {
+  border: 2px solid var(--brand);
+}
+
+.room-banner {
+  height: 175px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-banner-1 {
+  background-image: linear-gradient(135deg, #7dd3fc 0%, #0e7490 100%);
+}
+
+.room-banner-2 {
+  background-image: linear-gradient(135deg, #f2b544 0%, #0e7490 100%);
+}
+
+.room-banner-3 {
+  background-image: linear-gradient(135deg, #bae6fd 0%, #0b3c49 100%);
+}
+
+/* ==========================================================================
+   6. FOOTER
+   ========================================================================== */
+.site-footer {
+  background-color: var(--brand-dark);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
